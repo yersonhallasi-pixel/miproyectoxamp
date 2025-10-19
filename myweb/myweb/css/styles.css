@@ -1,0 +1,217 @@
+/* Custom styles for the website */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.carousel-item {
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+.news-section {
+    background-color: #f8f9fa;
+    padding: 40px 0;
+}
+.card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+.card-title {
+    color: #333;
+    font-weight: bold;
+}
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+    padding: 8px 20px;
+}
+.btn-primary:hover {
+    background-color: #0b5ed7;
+}
+footer {
+    margin-top: 50px;
+}
+@media (max-width: 768px) {
+    .carousel-item {
+        height: 300px;
+    }
+    .carousel-caption {
+        padding: 10px;
+    }
+    .carousel-caption h2 {
+        font-size: 1.5rem;
+    }
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+}
+/* --- NUEVOS ESTILOS PROFESIONALES PARA SERVICIOS --- */
+
+.page-header {
+    background: #111; /* Fondo negro sólido */
+    color: white;
+    padding: 60px 0;
+    border-bottom: 4px solid #00aaff; /* Borde azul neón */
+}
+
+.page-header h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(0, 170, 255, 0.5); /* Sombra de texto neón */
+}
+
+.service-card {
+    border: 1px solid #333;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: all 0.4s ease-in-out;
+    background: #1a1d24; /* Fondo de tarjeta oscuro */
+    overflow: hidden;
+    position: relative;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    border-color: #00aaff;
+    box-shadow: 0 0 25px rgba(0, 170, 255, 0.6); /* Efecto de "glow" o brillo */
+}
+
+.service-card .card-body {
+    position: relative;
+    z-index: 2;
+}
+
+.icon-circle {
+    width: 80px;
+    height: 80px;
+    color: #00aaff; /* Ícono color neón */
+    background: transparent;
+    border: 2px solid #00aaff;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover .icon-circle {
+    background-color: #00aaff;
+    color: #fff; /* Ícono se vuelve blanco sobre fondo azul */
+    box-shadow: 0 0 15px #00aaff;
+}
+
+.service-card h3.card-title {
+    font-weight: 600;
+    color: #ffffff; /* Título en blanco */
+}
+
+.service-card .card-text {
+    color: #adb5bd; /* Texto de descripción gris claro */
+}
+
+/* Animación de entrada que ya tenías */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.service-card {
+    animation: fadeInUp 0.5s ease-out forwards;
+    opacity: 0;
+}
+
+.row > .col-md-4:nth-child(1) .service-card { animation-delay: 0.1s; }
+.row > .col-md-4:nth-child(2) .service-card { animation-delay: 0.2s; }
+.row > .col-md-4:nth-child(3) .service-card { animation-delay: 0.3s; }
+/* --- NUEVOS ESTILOS PARA PÁGINA DE CONTACTO --- */
+
+.contact-form .form-control {
+    background-color: #2a2d34; /* Fondo oscuro para los campos */
+    color: #fff;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 12px;
+    transition: all 0.3s ease;
+}
+
+.contact-form .form-control:focus {
+    background-color: #1a1d24;
+    border-color: #00aaff; /* Borde azul neón al seleccionar */
+    box-shadow: 0 0 10px rgba(0, 170, 255, 0.5);
+}
+
+.contact-form .btn-primary {
+    background: linear-gradient(45deg, #0d6efd, #0dcaf0);
+    border: none;
+    padding: 12px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.contact-form .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(13, 110, 253, 0.4);
+}
+
+.contact-info-section {
+    background-color: #1a1d24; /* Fondo oscuro para la sección de info */
+    color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.contact-info li {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+}
+
+.contact-info i {
+    font-size: 1.5rem;
+    color: #00aaff;
+    margin-right: 20px;
+    width: 30px;
+    text-align: center;
+}
+
+.map-responsive {
+    overflow: hidden;
+    position: relative;
+    height: 250px; /* Altura fija para el mapa */
+    border-radius: 10px;
+    border: 2px solid #333;
+}
+
+.map-responsive iframe {
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+}
